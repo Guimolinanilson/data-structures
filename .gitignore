@@ -1,0 +1,5 @@
+/helpdesk
+/helpdesk.exe
+*.o
+*.obj
+*.dSYM/
